@@ -7,6 +7,17 @@ plan with a live map, every required stop, and signed daily ELD log sheets.
 > Built with **Django 5.2 (DRF)** on the backend, **React 19 + Vite 8 +
 > Tailwind 4 + Motion + Leaflet** on the frontend. Stateless — no database.
 
+### 🔗 Live deployment
+
+| | |
+|---|---|
+| 🌐 **Web app** | <https://eld-trip-planner-ecru.vercel.app> |
+| ⚙️ **API** | <https://eld-trip-planner-api-twpi.onrender.com> |
+
+> ⚠️ The API is hosted on Render's free tier, which spins down after 15 min
+> of inactivity. The first request after a cold start may take ~30 seconds
+> while the service wakes up — subsequent requests are fast.
+
 ---
 
 ## Features
